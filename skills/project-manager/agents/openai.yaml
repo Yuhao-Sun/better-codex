@@ -1,0 +1,4 @@
+interface:
+  display_name: "@project manager"
+  short_description: "Select agents, assign tasks, and verify project deliverables"
+  default_prompt: "Use $project-manager to identify the roles needed, delegate independent work, and verify the final deliverables."

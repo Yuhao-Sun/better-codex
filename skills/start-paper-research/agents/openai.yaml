@@ -1,0 +1,4 @@
+interface:
+  display_name: "@start paper research"
+  short_description: "从研究问题出发，在本地运行实验、复核数据并撰写中文论文"
+  default_prompt: "请用 $start-paper-research 结合项目现有材料完成论文，按需运行本地实验，核对证据并交付可审阅稿。"
