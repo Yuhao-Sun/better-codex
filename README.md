@@ -9,13 +9,13 @@
 
 ## 在新电脑安装
 
-先确认新电脑上的 Git 可以访问这个私有仓库。打开 Codex，粘贴下面一段话。
+这是公开仓库，无需登录 GitHub。打开 Codex，粘贴下面一段话。
 
 ```text
 请使用 $skill-installer 从 GitHub 仓库 Yuhao-Sun/better-codex 的 main 分支安装 skills/project-manager 和 skills/start-paper-research 两个技能。保留本机其他配置，若有同名技能先比较差异，不要直接覆盖。安装后检查两个技能及其附属文件是否完整。
 ```
 
-如果只有浏览器能访问私有仓库，登录 GitHub 后[下载 ZIP](https://github.com/Yuhao-Sun/better-codex/archive/refs/heads/main.zip)，解压并把整个文件夹交给 Codex，请它将 `skills` 下的两个目录安装到当前用户的 Codex 技能目录。
+如果网络环境限制直接安装，可以[下载 ZIP](https://github.com/Yuhao-Sun/better-codex/archive/refs/heads/main.zip)，解压并把整个文件夹交给 Codex，请它将 `skills` 下的两个目录安装到当前用户的 Codex 技能目录。
 
 ## 验证安装
 
